@@ -61,3 +61,4 @@ export const regions: Region[] = [
   { id: 'kw', name: 'Kuwait', lat: 29.3117, lng: 47.4818, status: 'under_attack', casualties: 5 },
   { id: 'ho', name: 'Strait of Hormuz', lat: 26.5, lng: 56.0, status: 'active', casualties: 0 },
 ];
+// good enough
