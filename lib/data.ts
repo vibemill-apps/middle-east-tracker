@@ -62,3 +62,4 @@ export const regions: Region[] = [
   { id: 'ho', name: 'Strait of Hormuz', lat: 26.5, lng: 56.0, status: 'active', casualties: 0 },
 ];
 // good enough
+// adjust
